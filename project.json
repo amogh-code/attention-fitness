@@ -1,0 +1,106 @@
+{
+  "title": "Attention Fitness",
+  "words": "Mind tricks",
+  "what": [
+    "Five magic tricks played on your own attention.",
+    "Follow a pea under three cups, then drag the show backwards and see the rabbit, the moon and the colours you missed.",
+    "Each trick is a real attention experiment, and your answers become a model you can play with: chairs for letters, ribbons for doves, metres for a phone.",
+    "The last one works on your own picture: a thousand simulated people look at it, and you see what they notice."
+  ],
+  "use": [
+    "Tap the cups and follow the pea.",
+    "Say what else changed, then drag the slider to see what really happened.",
+    "Play the letters, the doves and the car, or skip straight to the models.",
+    "Drag the rabbit to where the crowd looks least, or add your own picture and move the ring."
+  ],
+  "built": [
+    "One race model sits behind the letters: every letter runs for a few chairs, and the page weighs about 15,000 possible minds against your answers.",
+    "The dove score takes lucky guesses out, so it shows what you really held.",
+    "A picture network of 61,368 numbers, trained from scratch on real eye tracking, runs in plain JavaScript in the page. On 140 photos it had never seen it scored 0.86 out of 1, against 0.73 for always guessing the middle.",
+    "The first show is one function of time, so it can be played, stopped and dragged backwards.",
+    "No language model, no accounts, no tracking. Pictures you add stay on your device."
+  ],
+  "stack": [
+    {
+      "name": "JavaScript and Canvas",
+      "why": "the engine, the stage and every drawing"
+    },
+    {
+      "name": "JAX",
+      "why": "trained the picture network once, before publishing"
+    },
+    {
+      "name": "esbuild",
+      "why": "packs the code into one file"
+    },
+    {
+      "name": "Node test runner and Playwright",
+      "why": "check the maths and play every act on laptop and phone sizes"
+    }
+  ],
+  "research": [
+    {
+      "text": "Healthy adults catch about three and a half letters from a flash. That is where the chairs come from.",
+      "source": "Wilms and Nielsen, Normative perceptual estimates for 91 healthy subjects age 60-75, 2014",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4187578/"
+    },
+    {
+      "text": "People found only 31 percent of slow colour changes, so the curtain and the cloth change slowly.",
+      "source": "Simons, Franconeri and Reimer, Change blindness in the absence of a visual disruption, 2000",
+      "url": "https://visualcognition.psych.northwestern.edu/publications/Simons_etal_gradual.pdf"
+    },
+    {
+      "text": "People who say they saw nothing still do a little better than chance when asked to pick, so the show asks before it reveals.",
+      "source": "Nartker and colleagues, reviewed preprint on inattentional blindness, eLife",
+      "url": "https://elifesciences.org/reviewed-preprints/100337"
+    },
+    {
+      "text": "In 522 adults, a second answer took 931 ms right after a first one and 552 ms with a gap. The difference is the starting cost of the phone.",
+      "source": "Eisenberg and colleagues, Self-Regulation Ontology data",
+      "url": "https://github.com/IanEisenberg/Self_Regulation_Ontology"
+    },
+    {
+      "text": "Eye tracking of 15 people on 700 photos trained and tested the crowd.",
+      "source": "Xu and colleagues, Predicting human gaze beyond pixels, 2014",
+      "url": "https://github.com/NUS-VIP/predicting-human-gaze-beyond-pixels"
+    },
+    {
+      "text": "Drivers who expect to brake need about 0.7 seconds, which sets where both cars start.",
+      "source": "Marc Green, Driver reaction time",
+      "url": "https://www.visualexpert.com/Resources/reactiontime.html"
+    }
+  ],
+  "limits": [
+    "It is a stage, not a medical test. Screens add small delays.",
+    "The crowd learned from everyday photos and has not been tested on posters, adverts or app screens. Its share of people looking at a spot was off by 22 points in 100 on average, and too high after 3 seconds.",
+    "The phone cost is a lab task turned into metres. Real roads vary more.",
+    "It has been played by a robot player on laptop and phone sizes, not yet by a group of real people."
+  ],
+  "pictures": [
+    {
+      "src": "pictures/shot-pea.jpg",
+      "say": "Everything changes while you follow the pea"
+    },
+    {
+      "src": "pictures/shot-race.jpg",
+      "say": "Letters race for four chairs"
+    },
+    {
+      "src": "pictures/shot-doves.jpg",
+      "say": "Hold your doves"
+    },
+    {
+      "src": "pictures/shot-car.jpg",
+      "say": "What a phone costs in metres"
+    },
+    {
+      "src": "pictures/shot-eyes.jpg",
+      "say": "A thousand people look for the rabbit"
+    }
+  ],
+  "know": [
+    "Seeing is a race for three or four chairs. Everything else in front of you never sits down.",
+    "When a colour changes slowly enough, about seven times in ten nobody notices.",
+    "Answering a phone just before you brake costs about five metres at 50 km/h. The queue is in your head, not your eyes."
+  ]
+}
