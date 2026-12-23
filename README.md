@@ -2,6 +2,8 @@
 
 **[Follow the pea.](https://amogh-code.github.io/attention-fitness/)** Five magic tricks played on your own attention.
 
+[Play](https://amogh-code.github.io/attention-fitness/play.html) · [How it works](https://amogh-code.github.io/attention-fitness/how.html)
+
 ![Three cups and a pea](docs/pictures/share.png)
 
 Built by Amogh Sai Krishnan. [All my cool projects](https://amogh-code.github.io/)

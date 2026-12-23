@@ -1,6 +1,7 @@
 {
   "title": "Attention Fitness",
   "words": "Mind tricks",
+  "play": "play.html",
   "what": [
     "Five magic tricks played on your own attention.",
     "Follow a pea under three cups, then drag the show backwards and see the rabbit, the moon and the colours you missed.",
@@ -8,10 +9,11 @@
     "The last one works on your own picture: a thousand simulated people look at it, and you see what they notice."
   ],
   "use": [
-    "Tap the cups and follow the pea.",
-    "Say what else changed, then drag the slider to see what really happened.",
-    "Play the letters, the doves and the car, or skip straight to the models.",
-    "Drag the rabbit to where the crowd looks least, or add your own picture and move the ring."
+    "Press Start, or skip straight in if you have been before.",
+    "Follow the pea, say what else changed, then drag the slider to see what really happened.",
+    "Play the letters, the doves and the car. On a laptop every trick works from the keyboard, on a phone from your thumb.",
+    "Drag the rabbit to where the crowd looks least, or add your own picture.",
+    "Keep the poster with your four numbers."
   ],
   "built": [
     "One race model sits behind the letters: every letter runs for a few chairs, and the page weighs about 15,000 possible minds against your answers.",
@@ -31,7 +33,7 @@
     },
     {
       "name": "esbuild",
-      "why": "packs the code into one file"
+      "why": "packs the code into a few small files"
     },
     {
       "name": "Node test runner and Playwright",
@@ -40,7 +42,7 @@
   ],
   "research": [
     {
-      "text": "Healthy adults catch about three and a half letters from a flash. That is where the chairs come from.",
+      "text": "Healthy adults aged 60 to 75 catch about three and a half letters from a flash. That is where the chairs come from.",
       "source": "Wilms and Nielsen, Normative perceptual estimates for 91 healthy subjects age 60-75, 2014",
       "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4187578/"
     },
@@ -72,9 +74,10 @@
   ],
   "limits": [
     "It is a stage, not a medical test. Screens add small delays.",
+    "Nobody has tested whether playing it improves attention.",
     "The crowd learned from everyday photos and has not been tested on posters, adverts or app screens. Its share of people looking at a spot was off by 22 points in 100 on average, and too high after 3 seconds.",
     "The phone cost is a lab task turned into metres. Real roads vary more.",
-    "It has been played by a robot player on laptop and phone sizes, not yet by a group of real people."
+    "A robot player has played it on laptop and phone sizes in Chromium. It has not been tried by a group of real people, on a real phone, or in Safari and Firefox."
   ],
   "pictures": [
     {
