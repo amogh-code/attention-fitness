@@ -8,7 +8,7 @@ const acts = window.lab = {
   a4: act4($('#car'), c => { me.cost = c; redraw(); }),
   a5: act5($('#eyes'), () => {}), me,
 };
-new IntersectionObserver(e => e.some(x => x.isIntersecting) && tuck(false), { threshold: .3 }).observe($('#eyes')); new IntersectionObserver(e => e.some(x => x.isIntersecting) && tuck(false)).observe($('#bill'));
+new IntersectionObserver(e => e.some(x => x.isIntersecting) && tuck(false), { threshold: .3 }).observe($('#eyes')); const calmEnd = new IntersectionObserver(e => e.some(x => x.isIntersecting) && tuck(false)); calmEnd.observe($('#bill')); calmEnd.observe($('#end'));
 document.fonts.ready.then(redraw); Promise.all([document.fonts.load('40px Oi'), document.fonts.load('700 30px Franklin')]).then(redraw);
 $$('[data-next]').forEach(b => b.addEventListener('click', () => $(b.dataset.next).scrollIntoView({ behavior: calm.matches ? 'auto' : 'smooth' })));
 $('#save').onclick = () => poster.toBlob(async b => {
