@@ -2,137 +2,64 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Attention Fitness: follow the pea</title>
-<meta name="description" content="Five magic tricks played on your own attention. Follow the pea, then see everything you missed.">
-<meta property="og:title" content="Follow the pea.">
-<meta property="og:description" content="Five magic tricks played on your own attention.">
+<script>if(location.search||location.hash)location.replace('play.html'+location.search+location.hash)</script>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Attention Fitness: find out what you miss</title>
+<meta name="description" content="Attention is what your mind lets in. The rest, you miss. Five magic tricks show you what.">
+<meta name="author" content="Amogh Sai Krishnan">
+<meta property="og:title" content="Attention Fitness">
+<meta property="og:description" content="Attention is what your mind lets in. The rest, you miss. Five magic tricks show you what.">
 <meta property="og:image" content="https://amogh-code.github.io/attention-fitness/pictures/share.png">
 <meta property="og:url" content="https://amogh-code.github.io/attention-fitness/">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#F9B7C2">
+<meta name="theme-color" content="#C8102E">
 <link rel="icon" href="icon.svg">
 <link rel="preload" href="fonts/oi.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css">
+<link rel="preload" href="fonts/franklin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="start.css">
 </head>
-<body>
+<body class="page">
+<header class="hero">
+  <a class="skip" href="play.html">Skip</a>
+  <div class="words">
+    <h1>Attention Fitness</h1>
+    <p class="line">Attention is what your mind lets in. The rest, you miss.</p>
+    <div class="begin"><a class="go" href="play.html" data-touch>Start</a><span class="key">or press Enter</span></div>
+    <ul class="facts"><li>Five tricks</li><li>10 minutes</li><li>No sound, no sign-up</li></ul>
+  </div>
+  <a class="frame" href="play.html" tabindex="-1" aria-hidden="true"><canvas data-mini="pea" data-from="1.2"></canvas></a>
+</header>
 <main>
-
-<section id="pea" class="act" data-mode="ready">
-  <canvas tabindex="0" role="img" aria-label="Three cups and a pea. Press Enter to start. When they stop, press 1, 2 or 3."></canvas>
-  <h1>Follow the pea.</h1>
-  <p class="say" role="status"></p>
-  <div class="panel ask">
-    <p>What else changed?</p>
-    <div class="chips">
-      <button class="chip" type="button" data-what="moon" aria-pressed="false" data-touch><canvas></canvas>The moon</button>
-      <button class="chip" type="button" data-what="candle" aria-pressed="false" data-touch><canvas></canvas>A candle</button>
-      <button class="chip" type="button" data-what="cloth" aria-pressed="false" data-touch><canvas></canvas>The cloth</button>
-      <button class="chip" type="button" data-what="rabbit" aria-pressed="false" data-touch><canvas></canvas>A rabbit</button>
-      <button class="chip" type="button" data-what="hat" aria-pressed="false" data-touch><canvas></canvas>A hat</button>
-      <button class="chip" type="button" data-what="curtain" aria-pressed="false" data-touch><canvas></canvas>The curtain</button>
-    </div>
-    <button class="go big" type="button" data-touch>Show me</button>
-  </div>
-  <div class="bar rewind">
-    <label><span class="sr">Drag through the show</span><input type="range" min="0" max="10" step="0.01" value="0"></label>
-    <div><button class="replay" type="button" data-touch>Again</button><button class="big" type="button" data-next="#letters" data-touch>Next trick</button></div>
+<section class="idea">
+  <div><h2>What is attention?</h2><p>A theatre with very few chairs. What sits down, you see.</p></div>
+  <div id="guess">
+    <h3>Six letters flash. How many will you catch?</h3>
+    <canvas role="img" aria-label="Six empty chairs. Pick how many letters get one."></canvas>
+    <div class="nums"><button type="button">1</button><button type="button">2</button><button type="button">3</button><button type="button">4</button><button type="button">5</button><button type="button">6</button></div>
+    <p class="why" role="status">Tap a chair.</p><p class="src" hidden>Average of 91 people, aged 60 to 75.</p>
   </div>
 </section>
-
-<section id="letters" class="act" data-mode="ready">
-  <canvas tabindex="0" role="img" aria-label="A dark window with six discs. Press Enter to flash six letters, then type the ones you saw."></canvas>
-  <h2>Tap the star.</h2>
-  <p class="say" role="status"></p><p class="count"></p>
-  <button class="skip" type="button" data-touch>Skip to the race</button>
-  <div class="panel keys"><p>Which ones did you see?</p><div class="grid"></div><button class="go big" type="button" data-touch>None</button></div>
-  <div class="bar racebar">
-    <button class="lamp big" type="button">Hold for light</button>
-    <div><button class="replay" type="button" data-touch>Test me</button><button type="button" data-next="#doves" data-touch>Next trick</button></div>
+<section class="take"><p class="ours">Our take</p><h2>You can’t train yourself to see everything. You can learn what you skip.</h2><p>Focus advice says try harder. We show you the limit.</p></section>
+<section class="do">
+  <h2>What you do</h2>
+  <div class="steps">
+    <a href="play.html#letters"><canvas data-mini="letters"></canvas><b>Catch letters in a flash.</b></a>
+    <a href="play.html#doves"><canvas data-mini="doves"></canvas><b>Hold doves with your mind.</b></a>
+    <a href="play.html#eyes"><canvas data-mini="eyes"></canvas><b>Hide from a thousand eyes.</b></a>
   </div>
+  <div class="pips" aria-hidden="true"><i class="on"></i><i></i><i></i></div>
 </section>
-
-<section id="doves" class="act" data-mode="idle">
-  <canvas tabindex="0" role="img" aria-label="Ten doves. Press Enter to start, then tap the ones that were tied to your hand."></canvas>
-  <h2>Hold your doves.</h2>
-  <p class="say" role="status"></p><p class="count"></p>
-  <div class="bar over"><div><button class="faster" type="button" data-touch>Faster</button><button class="replay" type="button" data-touch>Again</button><button class="big" type="button" data-next="#car" data-touch>Next trick</button></div></div>
+<section class="get"><canvas role="img" aria-label="An example poster: 3.6 chairs for letters, 4.2 doves held, 3 of 4 changes missed, phone costs 5 metres"></canvas><div><h2>You leave with your own poster.</h2><p>Four numbers about your mind.</p></div></section>
+<section class="trust">
+  <h2>How far to trust it</h2>
+  <div class="two"><div><b>140 photos</b><h3>Checked</h3><p>The crowd was compared with real people’s eyes on photos it had never seen.</p></div><div class="no"><b>0 people</b><h3>Not checked</h3><p>Nobody has tested whether playing this improves attention. It is not a medical test.</p></div></div>
+  <a class="more" href="how.html">How it works</a>
 </section>
-
-<section id="car" class="act" data-mode="idle">
-  <canvas tabindex="0" role="img" aria-label="A rabbit driving. Press Enter to start. Space brakes. Left and right arrows answer the phone."></canvas>
-  <h2>Brake for the hat.</h2>
-  <p class="say" role="status"></p><p class="count"></p>
-  <button class="skip" type="button" data-touch>Skip to the crash</button>
-  <div class="phone"><div class="screen"><div class="card" aria-hidden="true"><svg class="heart" viewBox="0 0 40 40"><path d="M20 35C-6 17 8 1 20 12 32 1 46 17 20 35Z"/></svg><svg class="moon" viewBox="0 0 40 40"><path d="M26 4A17 17 0 1 0 36 26 14 14 0 0 1 26 4Z"/></svg></div></div>
-    <div class="replies"><button type="button" data-suit="heart" aria-label="Heart"><svg class="heart" viewBox="0 0 40 40"><path d="M20 35C-6 17 8 1 20 12 32 1 46 17 20 35Z"/></svg></button><button type="button" data-suit="moon" aria-label="Moon"><svg class="moon" viewBox="0 0 40 40"><path d="M26 4A17 17 0 1 0 36 26 14 14 0 0 1 26 4Z"/></svg></button></div></div>
-  <button class="pedal" type="button">Brake</button>
-  <div class="bar crash">
-    <p class="impact"></p>
-    <label class="dial"><span class="sr">Speed</span><input type="range" min="20" max="120" step="5" value="50"><output>50 km/h</output></label>
-    <div><button class="replay" type="button" data-touch>Test me</button><button class="big" type="button" data-next="#eyes" data-touch>Next trick</button></div>
-  </div>
-</section>
-
-<section id="eyes" class="act">
-  <canvas tabindex="0" role="img" aria-label="A picture and a crowd of a thousand. Move the rabbit with the arrow keys to where the crowd looks least."></canvas>
-  <h2>Hide the rabbit.</h2>
-  <p class="say" role="status"></p>
-  <div class="bar eyesbar">
-    <p class="best"></p>
-    <div class="thumbs"><button class="thumb" data-pic="street" type="button" aria-label="Street" data-touch></button><button class="thumb" data-pic="museum" type="button" aria-label="Museum" data-touch></button><button class="thumb" data-pic="lions" type="button" aria-label="Lions" data-touch></button><label class="own" data-touch>Your picture<input type="file" accept="image/*" class="sr"></label></div>
-    <div class="row"><div class="tools"><button data-tool="rabbit" type="button" aria-pressed="true">Rabbit</button><button data-tool="ring" type="button" aria-pressed="false">Ring</button></div>
-    <label class="secs"><span class="sr">Seconds the crowd gets</span><input type="range" min="1" max="5" step="1" value="3"><output>3 s</output></label></div>
-  </div>
-</section>
-
-<section id="bill"><canvas role="img" aria-label="A poster with your results"></canvas><button id="save" class="big" type="button" data-touch>Keep the poster</button></section>
-
-<section id="end">
-  <now-you-know>
-    <p>Seeing is a race for three or four chairs. Everything else in front of you never sits down.</p>
-    <p>When a colour changes slowly enough, about seven times in ten nobody notices.</p>
-    <p>Answering a phone just before you brake costs about five metres at 50 km/h. The queue is in your head, not your eyes.</p>
-  </now-you-know>
-  <details>
-    <summary>How it works, sources and limits</summary>
-    <div id="notes">
-    <h3>What each trick does</h3>
-    <ul>
-      <li><b>The pea.</b> While you follow one cup, the curtain, the cloth and the moon change slowly and a rabbit walks through. The candle and the hat never appear.</li>
-      <li><b>The letters.</b> Six letters flash for 33 to 200 thousandths of a second. The engine weighs about 15,000 possible minds against your answers and keeps the average: how many chairs, how fast the race.</li>
-      <li><b>The doves.</b> Lucky guesses are taken out of your score, so the number is what you really held.</li>
-      <li><b>The car.</b> Your brake time with a phone question just before it, minus your brake time alone. The metres are speed times that delay. Both cars start from a 0.75 second reaction and grip of 0.7.</li>
-      <li><b>The eyes.</b> A small picture network, 61,368 numbers, learned where 15 people really looked in 560 photos. A thousand simulated people then glance over your picture. Your picture stays on your device.</li>
-    </ul>
-    <h3>Checked against real people</h3>
-    <ul>
-      <li>On 140 photos it had never seen, the network scored 0.86 out of 1 at telling looked-at places from the rest. Always guessing the middle scores 0.73. Other real people score 0.93.</li>
-      <li>For a ring placed on those photos, the share of the crowd that looked was off by 22 points in 100 on average, and tended to be too high after 3 seconds. Half of the real viewers predict the other half to within 13.</li>
-      <li>The phone cost starts from 522 adults who answered two things at once: the second answer took 931 ms when the two came almost together, and 552 ms when they were apart.</li>
-    </ul>
-    <h3>Limits</h3>
-    <ul>
-      <li>This is a stage, not a medical test. Screens and touchscreens add small delays.</li>
-      <li>The crowd learned from everyday photos. It has not been tested on posters, adverts or app screens.</li>
-      <li>The car test is a lab task turned into metres. Real roads vary far more.</li>
-      <li>The letter race starts from 91 adults aged 60 to 75. Younger people usually race faster.</li>
-    </ul>
-    <h3>Sources</h3>
-    <ul>
-      <li><a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4187578/">Wilms and Nielsen</a>, the letter race in 91 healthy adults, 2014</li>
-      <li><a href="https://visualcognition.psych.northwestern.edu/publications/Simons_etal_gradual.pdf">Simons, Franconeri and Reimer</a>, slow changes go unseen, 2000. People found 31% of slow colour changes.</li>
-      <li><a href="https://elifesciences.org/reviewed-preprints/100337">Nartker and colleagues</a>, people who say they saw nothing still know a little, 2025</li>
-      <li><a href="https://github.com/IanEisenberg/Self_Regulation_Ontology">Self-Regulation Ontology</a>, two answers at once, 522 adults</li>
-      <li><a href="https://github.com/NUS-VIP/predicting-human-gaze-beyond-pixels">Xu and colleagues</a>, eye tracking on 700 photos, 2014 (MIT licence)</li>
-      <li><a href="https://www.visualexpert.com/Resources/reactiontime.html">Marc Green</a>, how long drivers take to brake</li>
-      <li>Photos: <a href="https://polyhaven.com/">Poly Haven</a> (CC0). Type: Oi and Libre Franklin (SIL Open Font License).</li>
-    </ul>
-    </div>
-  </details>
-</section>
+<section class="last"><h2>Keep your eye on the pea.</h2><a class="go" href="play.html" data-touch>Start</a></section>
 </main>
-<script src="app.js" defer></script>
+<div class="thumb-start"><a class="go" href="play.html" data-touch>Start</a></div>
+<noscript><p class="nojs">The tricks need JavaScript. <a href="how.html">How it works</a> does not.</p></noscript>
+<script src="start.js" defer></script>
 <script src="https://amogh-code.github.io/signature.js" defer></script>
 </body>
 </html>

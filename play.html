@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Follow the pea: Attention Fitness</title>
+<meta name="description" content="Five magic tricks played on your own attention. Follow the pea, then see everything you missed.">
+<meta property="og:title" content="Follow the pea.">
+<meta property="og:description" content="Five magic tricks played on your own attention.">
+<meta property="og:image" content="https://amogh-code.github.io/attention-fitness/pictures/share.png">
+<meta property="og:url" content="https://amogh-code.github.io/attention-fitness/play.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#F9B7C2">
+<link rel="icon" href="icon.svg">
+<link rel="preload" href="fonts/oi.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="wings" aria-label="Tricks"><a href="#pea" aria-label="The pea"><canvas></canvas></a><a href="#letters" aria-label="The letters"><canvas></canvas></a><a href="#doves" aria-label="The doves"><canvas></canvas></a><a href="#car" aria-label="The car"><canvas></canvas></a><a href="#eyes" aria-label="The eyes"><canvas></canvas></a></nav>
+<main>
+
+<section id="pea" class="act" data-mode="ready">
+  <canvas tabindex="0" role="img" aria-label="Three cups and a pea. Press Enter to start. When they stop, press 1, 2 or 3."></canvas>
+  <h1>Follow the pea.</h1>
+  <p class="hint"><span data-in="ready"><kbd>Enter</kbd></span><span data-in="pick"><kbd>1</kbd><kbd>2</kbd><kbd>3</kbd></span></p>
+  <p class="say" role="status"></p>
+  <div class="panel ask">
+    <p>What else changed?</p>
+    <div class="chips">
+      <button class="chip" type="button" data-what="moon" aria-pressed="false" data-touch><canvas></canvas>The moon</button>
+      <button class="chip" type="button" data-what="candle" aria-pressed="false" data-touch><canvas></canvas>A candle</button>
+      <button class="chip" type="button" data-what="cloth" aria-pressed="false" data-touch><canvas></canvas>The cloth</button>
+      <button class="chip" type="button" data-what="rabbit" aria-pressed="false" data-touch><canvas></canvas>A rabbit</button>
+      <button class="chip" type="button" data-what="hat" aria-pressed="false" data-touch><canvas></canvas>A hat</button>
+      <button class="chip" type="button" data-what="curtain" aria-pressed="false" data-touch><canvas></canvas>The curtain</button>
+    </div>
+    <button class="go big" type="button" data-touch>Show me</button>
+  </div>
+  <div class="bar rewind">
+    <label><span class="sr">Drag through the show</span><input type="range" min="0" max="10" step="0.01" value="0"></label>
+    <div><button class="replay" type="button" data-touch>Again</button><button class="big" type="button" data-next="#letters" data-touch>Next trick</button></div>
+  </div>
+</section>
+
+<section id="letters" class="act" data-mode="ready">
+  <canvas tabindex="0" role="img" aria-label="A dark window with six discs. Press Enter to flash six letters, then type the ones you saw."></canvas>
+  <h2>Hit the star.</h2>
+  <p class="hint"><span data-in="ready next"><kbd>Space</kbd></span><span data-in="type">Type them, then <kbd>Enter</kbd></span><span data-in="race">Hold <kbd>Space</kbd></span></p>
+  <p class="say" role="status"></p><p class="count"></p>
+  <button class="skip" type="button" data-touch>Skip to the race</button>
+  <div class="panel keys"><p>Which ones did you see?</p><div class="grid"></div><button class="go big" type="button" data-touch>None</button></div>
+  <div class="bar racebar">
+    <button class="lamp big" type="button">Hold for light</button>
+    <div><button class="replay" type="button" data-touch>Test me</button><button type="button" data-next="#doves" data-touch>Next trick</button></div>
+  </div>
+</section>
+
+<section id="doves" class="act" data-mode="idle">
+  <canvas tabindex="0" role="img" aria-label="Ten doves. Press Enter to start, then tap the ones that were tied to your hand."></canvas>
+  <h2>Hold your doves.</h2>
+  <p class="hint"><span data-in="idle"><kbd>Space</kbd></span></p>
+  <p class="say" role="status"></p><p class="count"></p>
+  <div class="bar over"><div><button class="faster" type="button" data-touch>Faster</button><button class="replay" type="button" data-touch>Again</button><button class="big" type="button" data-next="#car" data-touch>Next trick</button></div></div>
+</section>
+
+<section id="car" class="act" data-mode="idle">
+  <canvas tabindex="0" role="img" aria-label="A rabbit driving. Press Enter to start. Space brakes. Left and right arrows answer the phone."></canvas>
+  <h2>Brake for the hat.</h2>
+  <p class="hint"><span data-in="idle alone"><kbd>Space</kbd></span><span data-in="phone"><kbd>←</kbd> heart <kbd>→</kbd> moon <kbd>Space</kbd> brake</span></p>
+  <p class="say" role="status"></p><p class="count"></p>
+  <button class="skip" type="button" data-touch>Skip to the crash</button>
+  <div class="phone"><div class="screen"><div class="card" aria-hidden="true"><svg class="heart" viewBox="0 0 40 40"><path d="M20 35C-6 17 8 1 20 12 32 1 46 17 20 35Z"/></svg><svg class="moon" viewBox="0 0 40 40"><path d="M26 4A17 17 0 1 0 36 26 14 14 0 0 1 26 4Z"/></svg></div></div>
+    <div class="replies"><button type="button" data-suit="heart" aria-label="Heart"><svg class="heart" viewBox="0 0 40 40"><path d="M20 35C-6 17 8 1 20 12 32 1 46 17 20 35Z"/></svg></button><button type="button" data-suit="moon" aria-label="Moon"><svg class="moon" viewBox="0 0 40 40"><path d="M26 4A17 17 0 1 0 36 26 14 14 0 0 1 26 4Z"/></svg></button></div></div>
+  <button class="pedal" type="button">Brake</button>
+  <div class="bar crash">
+    <p class="impact"></p>
+    <label class="dial"><span class="sr">Speed</span><input type="range" min="20" max="120" step="5" value="50"><output>50 km/h</output></label>
+    <div><button class="replay" type="button" data-touch>Test me</button><button class="big" type="button" data-next="#eyes" data-touch>Next trick</button></div>
+  </div>
+</section>
+
+<section id="eyes" class="act">
+  <canvas tabindex="0" role="img" aria-label="A picture and a crowd of a thousand. Move the rabbit with the arrow keys to where the crowd looks least."></canvas>
+  <h2>Hide the rabbit.</h2>
+  <p class="say" role="status"></p>
+  <div class="bar eyesbar">
+    <p class="best"></p><p class="note" role="alert"></p><button class="retry big" type="button" data-touch>Call them back</button>
+    <div class="thumbs"><button class="thumb" data-pic="street" type="button" aria-label="Street" data-touch></button><button class="thumb" data-pic="museum" type="button" aria-label="Museum" data-touch></button><button class="thumb" data-pic="lions" type="button" aria-label="Lions" data-touch></button><label class="own" data-touch>Your picture<input type="file" accept="image/*" class="sr"></label></div>
+    <div class="row"><div class="tools"><button data-tool="rabbit" type="button" aria-pressed="true">Rabbit</button><button data-tool="ring" type="button" aria-pressed="false">Ring</button></div>
+    <label class="secs"><span class="sr">Seconds the crowd gets</span><input type="range" min="1" max="5" step="1" value="3"><output>3 s</output></label></div>
+  </div>
+</section>
+
+<section id="bill"><canvas role="img" aria-label="A poster with your results"></canvas><div><button id="save" class="big" type="button" data-touch>Keep the poster</button><button id="clear" type="button" data-touch hidden>Clear it</button></div></section>
+
+<section id="end">
+  <now-you-know>
+    <p>Seeing is a race for three or four chairs. Everything else in front of you never sits down.</p>
+    <p>When a colour changes slowly enough, about seven times in ten nobody notices.</p>
+    <p>Answering a phone just before you brake costs about five metres at 50 km/h. The queue is in your head, not your eyes.</p>
+  </now-you-know>
+  <a class="more" href="how.html">How it works</a>
+</section>
+</main>
+<noscript><p class="nojs">The tricks need JavaScript. <a href="how.html">How it works</a> does not.</p></noscript>
+<script src="app.js" defer></script>
+<script src="https://amogh-code.github.io/signature.js" defer></script>
+</body>
+</html>
