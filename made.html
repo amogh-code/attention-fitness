@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Nothing up our sleeve: how Attention Fitness is made</title>
+<meta name="description" content="The method, the data, the checks and the trade-offs behind five tricks on your attention.">
+<meta name="author" content="Amogh Sai Krishnan">
+<meta property="og:title" content="Nothing up our sleeve: how Attention Fitness is made">
+<meta property="og:description" content="The method, the data, the checks and the trade-offs behind five tricks on your attention.">
+<meta property="og:image" content="https://amogh-code.github.io/attention-fitness/pictures/share.png">
+<meta property="og:url" content="https://amogh-code.github.io/attention-fitness/made.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0B3D2E">
+<link rel="icon" href="icon.svg">
+<link rel="preload" href="fonts/oi.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/franklin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="site.css">
+</head>
+<body class="page made">
+<nav class="cups" aria-label="Pages"><a href="./"><svg viewBox="0 0 48 46" aria-hidden="true"><circle class="pea" cx="24" cy="38" r="5.5"/><g class="cup"><path d="M14 8Q24 4 34 8L39 37H9Z"/><path class="stripe" d="M19 8 17 34M24 7V34M29 8 31 34"/><rect x="6" y="32" width="36" height="8" rx="4"/></g></svg><span>Home</span></a><a href="product.html"><svg viewBox="0 0 48 46" aria-hidden="true"><circle class="pea" cx="24" cy="38" r="5.5"/><g class="cup"><path d="M14 8Q24 4 34 8L39 37H9Z"/><path class="stripe" d="M19 8 17 34M24 7V34M29 8 31 34"/><rect x="6" y="32" width="36" height="8" rx="4"/></g></svg><span>Product</span></a><a href="about.html"><svg viewBox="0 0 48 46" aria-hidden="true"><circle class="pea" cx="24" cy="38" r="5.5"/><g class="cup"><path d="M14 8Q24 4 34 8L39 37H9Z"/><path class="stripe" d="M19 8 17 34M24 7V34M29 8 31 34"/><rect x="6" y="32" width="36" height="8" rx="4"/></g></svg><span>About</span></a><a href="made.html" aria-current="page"><svg viewBox="0 0 48 46" aria-hidden="true"><circle class="pea" cx="24" cy="38" r="5.5"/><g class="cup"><path d="M14 8Q24 4 34 8L39 37H9Z"/><path class="stripe" d="M19 8 17 34M24 7V34M29 8 31 34"/><rect x="6" y="32" width="36" height="8" rx="4"/></g></svg><span><span class="long">How it’s made</span><span class="short" aria-hidden="true">Made</span></span></a><a class="go" href="play.html" data-touch>Start</a></nav>
+<main>
+<section class="live">
+  <h1>Nothing up our sleeve.</h1>
+  <ol class="flow">
+    <li><canvas data-step="photo"></canvas><b>A photo</b></li>
+    <li><canvas data-step="heat"></canvas><b>A small network marks what pulls the eye</b></li>
+    <li><canvas data-step="one"></canvas><b>One person looks around</b></li>
+    <li><canvas data-step="all"></canvas><b>A thousand do</b></li>
+  </ol>
+  <div class="ran"><p role="status">The crowd is looking.</p><div class="pick"><button type="button" data-pic="street" aria-pressed="true">Street</button><button type="button" data-pic="museum" aria-pressed="false">Museum</button><button type="button" data-pic="lions" aria-pressed="false">Lions</button></div></div>
+</section>
+<section class="sums">
+  <h2>How a trick becomes a number</h2>
+  <div class="trio">
+    <figure id="race"><figcaption>Letters</figcaption><canvas role="img" aria-label="Letters caught against flash length. The line flattens when the chairs run out."></canvas><p role="status"></p><label><span class="sr">Flash length</span><input type="range" min="10" max="200" step="5" value="80"></label></figure>
+    <figure id="luck"><figcaption>Doves</figcaption><canvas role="img" aria-label="Ten doves, five to find. Some finds are luck."></canvas><p role="status"></p><label><span class="sr">Doves really held</span><input type="range" min="0" max="5" step="1" value="2"></label></figure>
+    <figure id="stop"><figcaption>Car</figcaption><canvas role="img" aria-label="Stopping distance, split into reacting, the phone and braking."></canvas><p role="status"></p><label><span class="sr">Speed</span><input type="range" min="20" max="120" step="5" value="50"></label></figure>
+  </div>
+</section>
+<section class="queue">
+  <div><h2>The phone’s cost is real data</h2><p>522 adults answered two things. The closer together, the slower the second.</p></div>
+  <canvas role="img" aria-label="Time for the second answer: 931 milliseconds when it comes 50 milliseconds after the first, 838 at 150, 716 at 300 and 552 at 800."></canvas>
+</section>
+<section class="checks">
+  <h2>Does the crowd look like real people?</h2>
+  <div class="meter" role="img" aria-label="Score for telling looked-at places from the rest. Guessing the middle 0.73, this crowd 0.86, other real people 0.93."><div style="--v:.727"><b>0.73</b><span>Guessing the middle</span></div><div class="us" style="--v:.855"><b>0.86</b><span>Our crowd</span></div><div style="--v:.93"><b>0.93</b><span>Other real people</span></div></div>
+  <p>140 photos it had never seen. 0.5 is a coin flip, 1 is perfect.</p>
+  <p class="weak"><b>Weak spot:</b> its head count in a ring is off by 22 in 100, usually too high.</p>
+</section>
+<section class="trade">
+  <h2>What we chose, and what it cost</h2>
+  <ul>
+    <li><b>A network of 61,368 numbers</b><span>Runs in the page. Misses fine detail.</span></li>
+    <li><b>A show you can drag backwards</b><span>Everything is drawn by code. No real video.</span></li>
+    <li><b>Ten minutes, not an hour</b><span>Your numbers are rough.</span></li>
+    <li><b>No account, no server</b><span>Your poster lives on one device.</span></li>
+  </ul>
+</section>
+<section class="kit">
+  <h2>Built with</h2>
+  <ul><li><b>JavaScript</b>every sum</li><li><b>Canvas</b>every drawing</li><li><b>Web Worker</b>lets the crowd think on the side</li><li><b>JAX</b>trained the network, once</li><li><b>esbuild</b>packs the files</li><li><b>Playwright</b>the robot that plays it</li></ul>
+  <p>No language model.</p>
+  <details><summary>Data and sources</summary><ul>
+    <li><a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4187578/">Wilms and Nielsen, 2014</a>The letter race in 91 healthy adults aged 60 to 75: 3.5 letters on average.</li>
+    <li><a href="https://visualcognition.psych.northwestern.edu/publications/Simons_etal_gradual.pdf">Simons, Franconeri and Reimer, 2000</a>People found 31% of slow colour changes.</li>
+    <li><a href="https://elifesciences.org/reviewed-preprints/100337">Nartker and colleagues, eLife</a>People who say they saw nothing still know a little.</li>
+    <li><a href="https://github.com/IanEisenberg/Self_Regulation_Ontology">Self-Regulation Ontology</a>Two answers at once, 522 adults.</li>
+    <li><a href="https://github.com/NUS-VIP/predicting-human-gaze-beyond-pixels">Xu and colleagues, 2014</a>Eye tracking of 15 people on 700 photos. 560 trained the network, 140 tested it. MIT licence.</li>
+    <li><a href="https://www.visualexpert.com/Resources/reactiontime.html">Marc Green</a>How long drivers take to brake.</li>
+    <li><a href="https://polyhaven.com/">Poly Haven</a>The three photos, CC0.</li>
+    <li><a href="https://github.com/amogh-code/attention-fitness">The code</a>All of it, open.</li>
+  </ul></details>
+</section>
+<section class="last"><h2>Now you know the trick.</h2><a class="go main" href="play.html" data-touch>Start</a></section>
+</main>
+<noscript><p class="nojs">The pictures and tricks need JavaScript. The words do not.</p></noscript>
+<script src="made.js" defer></script>
+<script src="https://amogh-code.github.io/signature.js" defer></script>
+</body>
+</html>
