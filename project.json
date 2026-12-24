@@ -1,6 +1,9 @@
 {
   "title": "Attention Fitness",
   "words": "Mind tricks",
+  "line": "Play five magic tricks on your own attention and see what you miss.",
+  "section": "mind",
+  "wow": 2,
   "play": "play.html",
   "what": [
     "Five magic tricks played on your own attention.",
