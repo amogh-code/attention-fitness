@@ -27,7 +27,7 @@ export function act5(root, done) {
   let veil = null, was = '', still = 0, pit = null, pitKey = '', lastSay = ''; const step = new Uint8Array(PEOPLE);
   const s = stage($('canvas', root), (g, w, h, dt) => {
     const calm_ = [spot.x, spot.y, what, secs.value, asked, waiting, dirty, held, broken, w, h, s.d, busy].join(); if (calm_ !== was) { was = calm_; still = 0; } else if (play >= 1) still += dt; if (still > 1.2 && img) return;
-    s.still(`${w},${h}`, q => { q.fillStyle = INK; q.fillRect(0, 0, w, h); }); if (!img) return; const tight = w < 700, a = img.width / img.height, top = h * (tight ? .19 : .175), room = h * (tight ? .4 : .53), bw = Math.min(w - (tight ? 24 : 80), room * a), bh = bw / a; box_ = { x: (w - bw) / 2, y: top + (room - bh) / 2, w: bw, h: bh };
+    s.still(`${w},${h}`, q => { q.fillStyle = INK; q.fillRect(0, 0, w, h); }); if (!img) return; const tight = w < 700, a = img.width / img.height, small_ = tight && h < 720, top = small_ ? say.offsetTop + say.offsetHeight + 16 : h * (tight ? .19 : .175), room = small_ ? Math.min(h * .4, $('.eyesbar', root).offsetTop - top - 108) : h * (tight ? .4 : .53), bw = Math.min(w - (tight ? 24 : 80), room * a), bh = bw / a; box_ = { x: (w - bw) / 2, y: top + (room - bh) / 2, w: bw, h: bh };
     const b = box_, T = +secs.value; if (dirty && !held) think();
     // audience
     const cols = tight ? 63 : 125, rows = Math.ceil(PEOPLE / cols), cw = Math.min((w - 24) / cols, 10.5), ay = b.y + b.h + (tight ? 20 : 22), ax = w / 2 - cols * cw / 2; if (play < 1) play = Math.min(1, play + dt / 2.6); const now = play * T * 1000; let seen = 0;

@@ -27,12 +27,12 @@ export function act4(root, done) {
   // ---------- two cars, one hat ----------
   const slide = new Spring(0, 40, 9);
   function result(g, w, h, dt) {
-    const now_ = `${dial.value},${run},${w},${h},${cost},${s.d}`; if (now_ === drawn && run === 1) return; drawn = now_;
+    const now_ = `${$('.crash', root).offsetTop},${dial.value},${run},${w},${h},${cost},${s.d}`; if (now_ === drawn && run === 1) return; drawn = now_;
     const small = w < 700, S = +dial.value, base = ALONE, a = stopping(S, base), b = stopping(S, base + cost), far = Math.max(28, b + 14), z = clamp(w / 1150, .42, .95), nose = 208 * z, x0 = nose + 12 + 44 * z, px = (w - x0 - 34) / far;
     run = Math.min(1, run + dt / 1.9); const T = run * 9;
     const where = wait => { const v = S / 3.6, t = T; if (t < wait) return v * t; const q = 6.867, d = Math.min(t - wait, v / q); return v * wait + v * d - .5 * q * d * d; };
     s.still(`crash${w},${h}`, q => { q.fillStyle = YEL; q.fillRect(0, 0, w, h); });
-    const lanes = [[h * (small ? .39 : .34), base, false], [h * (small ? .58 : .56), base + cost, true]], hatX = x0 + (a + 1.2) * px, late = speedAt(S, base + cost, a + 1.2);
+    const low = small ? Math.min(h * .58, $('.crash', root).offsetTop - 44 * z - 42) : h * .56, lanes = [[small ? Math.min(h * .39, low - 108) : h * .34, base, false], [low, base + cost, true]], hatX = x0 + (a + 1.2) * px, late = speedAt(S, base + cost, a + 1.2);
     for (const [y, wt, ph] of lanes) {
       const d = where(wt); g.fillStyle = BONE; g.fillRect(0, y - 6, w, 44 * z + 14); g.fillStyle = INK; g.fillRect(0, y - 9, w, 5); g.fillRect(0, y + 44 * z + 6, w, 5);
       g.font = `600 ${small ? 12 : 14}px Franklin`; g.textAlign = 'center'; g.textBaseline = 'top'; for (let m = 0; m <= far; m += far > 90 ? 20 : 10) { const x = x0 + m * px; g.fillRect(x - 1.5, y + 44 * z + 8, 3, 9); if (ph) g.fillText(m ? `${m} m` : '0', x, y + 44 * z + 22); }
