@@ -2,7 +2,7 @@
 
 **[Follow the pea.](https://amogh-code.github.io/attention-fitness/)** Five magic tricks played on your own attention.
 
-[Play](https://amogh-code.github.io/attention-fitness/play.html) · [How it works](https://amogh-code.github.io/attention-fitness/how.html)
+[Play](https://amogh-code.github.io/attention-fitness/play.html) · [Product](https://amogh-code.github.io/attention-fitness/product.html) · [About](https://amogh-code.github.io/attention-fitness/about.html) · [How it’s made](https://amogh-code.github.io/attention-fitness/made.html)
 
 ![Three cups and a pea](docs/pictures/share.png)
 
@@ -17,7 +17,9 @@ npm test
 npm start
 ```
 
-`src/engine.js` holds all the maths and has no dependencies. `docs/` is the site.
+`src/engine.js` holds all the maths and has no dependencies. `src/pages/` holds the four pages around the tricks. `docs/` is the built site.
+
+With the site served on port 8099 and Playwright installed, `node tools/check.mjs` opens every page at seven screen sizes and plays each toy, and `node tools/pictures.mjs` retakes the screenshots by playing the real tricks.
 
 ## How well does the crowd match real people?
 
